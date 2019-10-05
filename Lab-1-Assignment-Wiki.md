@@ -18,10 +18,10 @@ The main objective of this lab assignment is to get experienced with some of the
 * If I find the character in my dic, then flushing out my dic and checking my temporary length is greater than max length. If temlenght>maxlength then I am replacing max length with temp length or else no change in the max length
 * In this way I can find the longest substring without repeating characters
 ### Workflow
-Task-1 code
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_1/Code.PNG)
 ### Output
 
-Task-1 output
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_1/Output.PNG)
 
 ## Problem-2: Creating a dictionary with key as names and values as a list of (subjects, marks) in sorted order
 ### Approach
@@ -31,21 +31,25 @@ Task-1 output
 * Each value in dict_values is a list of tuples. Sorting the list based on the name field in the tuple and storing them in another dict (sorted_dict)
 * Displaying the dictionary after sorting based on name and dumping the value in the JSON format with 4 as indentation.
 ### Workflow
-
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_2/Code.PNG)
 
 ### Output
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_2/Output.PNG)
 
-
-## Problem - 3 : Library Management System
+## Problem - 3: Library Management System using Python programming
 ### Approach
-
+My Library system contains 3 below components:
+1. List all the available books
+2. Request for Book
+3. Return Book
+To implement this I have considered
 
 ### Workflow
 
 
 ### Output
 
-## Problem - 5 : Comparing Different Classifications algorithms accuracy
+## Problem - 5: Comparing Different Classifications algorithms accuracy
 ### Approach
 Importing all required libraries
 Loading telecom customer details dataset using pandas library
