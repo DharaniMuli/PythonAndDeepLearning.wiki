@@ -1,6 +1,6 @@
 # Team members
-Dharani Muli CLASS ID: 21
-Teja Devarapalli CLASS ID: 12
+* Dharani Muli CLASS ID: 21
+* Teja Devarapalli CLASS ID: 12
 
 
 # Introduction
@@ -10,26 +10,26 @@ This report is about python and machine learning basic concepts
 The main objective of this lab assignment is to get experienced with some of the concepts in python like lists, tuples, sets, dictionaries, performing various string operations and OOPS concepts. This lab work also contains the application of some of the machine learning algorithms like Navie Bayes, SVM, KNN, Multiple regression and K-Means clustering.
 
 
-## Problem-1 : Finding longest substring without repeating characters
+## Problem-1: Finding longest substring without repeating characters
 ### Approach
 * Given an input string
 * Initially I find the length of the given string which helps me to traverse through the string till its length reaches.
-* I created a dictionary and for iteration, I am checking whether a particular character is in my dic or not. If not I am pushing it and assigning with value 1 and storing temporary length.
-* if we find the character in my dic, I flushing out my dic and checking my temporary length is greater than max length.If I temlenght>maxlength then I am replacing max length with temp length or else no change in the max length
-* In this way I found the longest substring without repeating characters
+* I created a dictionary and by iterating, I am checking whether a particular character is in my dic or not. If not I am pushing it to the dictionary and assigned with value 1 and storing length temporarily. 
+* If I find the character in my dic, then flushing out my dic and checking my temporary length is greater than max length. If temlenght>maxlength then I am replacing max length with temp length or else no change in the max length
+* In this way I can find the longest substring without repeating characters
 ### Workflow
 Task-1 code
 ### Output
 
 Task-1 output
 
-## Problem-2: Creating a dictionary with key as names and values as list of (subjects, marks) in sorted order
+## Problem-2: Creating a dictionary with key as names and values as a list of (subjects, marks) in sorted order
 ### Approach
-The input is given in the program itself ( input --> list of tuples )
-Initializing a dictionary with list elements as values.
-Storing the values of the list into a dictionary with key as name and (subject, marks) tuple as the value in the list.
-Each value in dict_values is a list of tuples. Sorting the list based on the name field in the tuple and storing them in another dict (sorted_dict)
-Displaying the dictionary after sorting based on name and dumping the value in the JSON format with 4 as indentation.
+* The input is given in the program itself ( input --> list of tuples )
+* Initializing a dictionary with list elements as values.
+* Storing the values of the list into a dictionary with key as name and (subject, marks) tuple as the value in the list.
+* Each value in dict_values is a list of tuples. Sorting the list based on the name field in the tuple and storing them in another dict (sorted_dict)
+* Displaying the dictionary after sorting based on name and dumping the value in the JSON format with 4 as indentation.
 ### Workflow
 
 
