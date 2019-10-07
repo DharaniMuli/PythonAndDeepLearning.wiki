@@ -34,7 +34,7 @@ The main objective of this lab assignment is to get experienced with some of the
 ![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_2/Code.PNG)
 
 ### Output
-![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_2/Output.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_2/output.PNG)
 
 ## Problem - 3: Library Management System using Python programming
 ### Approach
