@@ -51,20 +51,20 @@ To implement this I have considered
 
 ## Problem - 5: Comparing Different Classifications algorithms accuracy
 ### Approach
-Importing all required libraries
-Loading telecom customer details dataset using pandas library
-Replacing empty values in the Total Charges column with the NaN value and then dropping the fields with NaN value.
-dropping Customer ID column which is not necessary for classification as it a random number.
-Finding the correlation of each feature with other all features and plotting the heat map graph which shows the correlation with different shades of colors
-dropping all the columns which are having very less correlation
-converting all object datatypes ( categorical) to the numerical data type.
-Based on RFE feature selection ranking splitting the dataset into train and test dataset.
-Applying 3 different models and training the models with X_train and Y-train datasets.
-predicting the ouput y_predict for all 3 models.
-Using the y_predict and y_test data -> calculating the accuracy score provided by the metric sklearn library.
-After evaluating the scores -> kNN has 0.7 accuracy
-SVM linear has 1 accuracy score.
-where as naive bayes classification has 1 accuracy score.
+1. Importing all required libraries
+1. Loading telecom customer details dataset using the pandas library
+1. Replacing empty values in the Total Charges column with the NaN value and then dropping the fields with NaN value.
+1. dropping the Customer ID column which is not necessary for classification as it a random number.
+1. Finding the correlation of each feature with other all features and plotting the heat map graph which shows the correlation with different shades of colors
+1. dropping all the columns which are having very less correlation
+1. converting all object datatypes ( categorical) to the numerical data type.
+1. Based on RFE feature selection ranking splitting the dataset into train and test dataset.
+1. Applying 3 different models and training the models with X_train and Y-train datasets.
+1. predicting the output y_predict for all 3 models.
+1. Using the y_predict and y_test data -> calculating the accuracy score provided by the metric sklearn library.
+1. After evaluating the scores -> kNN has 0.7 accuracy
+1. SVM linear has 1 accuracy score.
+1. where as naive bayes classification has 1 accuracy score.
 ### Workflow
 
 
@@ -74,28 +74,28 @@ where as naive bayes classification has 1 accuracy score.
 
 ## Problem - 6 : Comparing Different clustering alogirithms accuracy
 ### Approach
-Importing all required libraries
-Loading College details dataset using pandas library
-Splitting the features/columns based on indexes
-printing the null values in the dataset for any column
-replacing the null values with the mean value
-Splitting the dataset and Applying the K means clustering on the dataset.
-predicting the test data using the build/trained model.
-Using the predicted score finding the Silhoutte score where it was 0.59 score.
-elbow method shows that k=2 value is the number of cluster from the elbow graph.
+1. Importing all required libraries
+1. Loading College details dataset using pandas library
+1. Splitting the features/columns based on indexes
+1. printing the null values in the dataset for any column
+1. replacing the null values with the mean value
+1. Splitting the dataset and Applying the K means clustering on the dataset.
+1. predicting the test data using the build/trained model.
+1. Using the predicted score finding the Silhoutte score where it was 0.59 score.
+1. elbow method shows that k=4 value is the number of cluster from the elbow graph.
 
 
 
-## Problem - 8 : Multiple Regression
+## Problem - 8 : Create Multiple Regression and evaluate the model  using  RMSE  and  R2  and  observations  improvement before and after the EDA
 ### Approach
-Boston dataset is chosen from pandas
-Data is checked for the null values. If there are any null values then they will be replaced by mean. In this data set there are no null values.
-Finding the correlation between the target class MEDV and features. Most correlated features are used and remaining all features are dropped.
-Splitting the data into training and test data using train_test_split
-Creating the regression model and training it by providing the train data
-Predicting the target class. In multiple regression, model evaluation is performed by using Mean square error and r2_score
-Calculating the Mean Square Error and R2 score
-A multiple regression model is evaluated as good if its Mean Square Error is low and R2_score is high. What we observed from this program is before performing EDA Mean Square Error is high and R2 score is low. After performing EDA, Mean Square Error is low and R2_score is high.
+1. Boston dataset is chosen from pandas
+1. Data is checked for the null values. If there are any null values then they will be replaced by mean. In this data set there are no null values.
+1. Finding the correlation between the target class MEDV and features. Most correlated features are used and remaining all features are dropped.
+1. Splitting the data into training and test data using train_test_split
+1. Creating the regression model and training it by providing the train data
+1. Predicting the target class. In multiple regression, model evaluation is performed by using Mean square error and r2_score
+1. Calculating the Mean Square Error and R2 score
+1. A multiple regression model is evaluated as good if its Mean Square Error is low and R2_score is high. What we observed from this program is before performing EDA Mean Square Error is high and R2 score is low. After performing EDA, Mean Square Error is low and R2_score is high.
 ### Workflow
 
 
