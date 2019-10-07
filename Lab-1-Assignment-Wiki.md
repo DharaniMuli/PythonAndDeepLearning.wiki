@@ -64,7 +64,7 @@ To implement this I have considered
 1. Using the y_predict and y_test data -> calculating the accuracy score provided by the metric sklearn library.
 1. After evaluating the scores -> kNN has 0.7 accuracy
 1. SVM linear has 1 accuracy score.
-1. where as naive bayes classification has 1 accuracy score.
+1. where as naive bayes classification has 0.5 accuracy score.
 ### Workflow
 ![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_5/Code1.PNG)
 
@@ -93,7 +93,7 @@ To implement this I have considered
 
 ### Exploratory Data Analysis
 
-![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_5/exploratory data analysis.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_5/exploratory_data_analysis.PNG)
 
 ### Null Check
 
@@ -116,8 +116,38 @@ To implement this I have considered
 1. replacing the null values with the mean value
 1. Splitting the dataset and Applying the K means clustering on the dataset.
 1. predicting the test data using the build/trained model.
-1. Using the predicted score finding the Silhoutte score where it was 0.59 score.
+1. Using the predicted score finding the Silhoutte score where it was 0.38 score.
 1. elbow method shows that k=4 value is the number of cluster from the elbow graph.
+
+### Workflow
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_6/Code1.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_6/Code2.PNG)
+
+### Output
+
+### Dataset
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_6/DataSet.PNG)
+
+### Null Values
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_6/NullValues.PNG)
+
+### Elbow
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_6/elbow.PNG)
+
+### Clustering
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_6/Output1.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_6/Output2.PNG)
+
+### Score
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_6/Score.PNG)
 
 
 
@@ -133,7 +163,12 @@ To implement this I have considered
 1. A multiple regression model is evaluated as good if its Mean Square Error is low and R2_score is high. What we observed from this program is before performing EDA Mean Square Error is high and R2 score is low. After performing EDA, Mean Square Error is low and R2_score is high.
 ### Workflow
 
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_8/Code1.PNG)
 
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_8/Code2.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_8/Code3.PNG)
 ### Output
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_8/Score.PNG)
 
 
