@@ -66,11 +66,46 @@ To implement this I have considered
 1. SVM linear has 1 accuracy score.
 1. where as naive bayes classification has 1 accuracy score.
 ### Workflow
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_5/Code1.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_5/Code2.PNG)
 
 
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_5/code3.PNG)
 ### Output
- 
 
+### Data
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_5/Data.PNG)
+
+### Before Replacing of String Values
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_5/Before_replaceOfStringValues.PNG)
+
+### After Replacing of String Values
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_5/After_replaceOfStringValues.PNG)
+
+### Correlation
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_5/CorrData.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_5/CorrData1.PNG)
+
+### Exploratory Data Analysis
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_5/exploratory data analysis.PNG)
+
+### Null Check
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_5/NullCheck.PNG)
+
+### Preprocessing
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_5/PreProcessing.PNG)
+
+### Accuracy 
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_5/AccuracyReport.PNG)
 
 ## Problem - 6 : Comparing Different clustering alogirithms accuracy
 ### Approach
