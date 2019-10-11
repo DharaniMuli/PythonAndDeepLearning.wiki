@@ -1,6 +1,7 @@
 # Team members
-* Dharani Muli CLASS ID: 21
-* Teja Devarapalli CLASS ID: 12
+* Dharani, Muli: CLASS ID: 21
+* Teja, Devarapalli: CLASS ID: 12
+* Ugandhar Reddy, Singani: CLASS ID:31
 
 
 # Introduction
