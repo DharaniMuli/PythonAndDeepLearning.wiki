@@ -171,6 +171,41 @@ Comparing Different clustering alogirithms accuracy
 
 ![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_6/Score.PNG)
 
+## Problem-7:
+Write a program in which take an Input file, use the simple approach below to summarize a text file:
+
+Link to input file: https://umkc.box.com/s/7by0f4540cdbdp3pm60h5fxxffefsvrw
+1. Read the data from a file
+1. Tokenize the text into words and apply lemmatization technique on each word.
+1. Find all the trigrams for the words.
+1. Extract the top 10 of the most repeated trigrams based on their count.
+1. Go through the text in the file. 
+1. Find all the sentences with the most repeated tri-grams
+1. Extract those sentences and concatenate. 
+1. Print the concatenated result
+
+### Approach
+
+1.I initially tokenize the text into words and apply the lemmatization technique on each word using word_tokenize method under nltk package in python
+2. And then performed trigram and extracted top 10 trigrams
+3. Then tokenized into input data into the sentence using "sent_tokenize" method and found all the sentences with the most repeated tri-grams. For finding top 10 valued I used a python in build method called "nlargest".
+4. After getting the required sentences I concatenated and printed.
+
+### Workflow
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_7/Code1.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_7/Code2.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_7/Code3.PNG)
+
+### Output
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_7/Task_b_Output.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_7/Task_c_d_Output.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_7/Task_e_f_g_h_Output.PNG)
 
 
 ## Problem - 8 : 
