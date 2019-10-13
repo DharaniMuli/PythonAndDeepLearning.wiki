@@ -11,7 +11,8 @@ This report is about python and machine learning basic concepts
 The main objective of this lab assignment is to get experienced with some of the concepts in python like lists, tuples, sets, dictionaries, performing various string operations and OOPS concepts. This lab work also contains the application of some of the machine learning algorithms like Navie Bayes, SVM, KNN, Multiple regression and K-Means clustering.
 
 
-## Problem-1: Finding longest substring without repeating characters
+## Problem-1: 
+Finding longest substring without repeating characters
 ### Approach
 * Given an input string
 * Initially I find the length of the given string which helps me to traverse through the string till its length reaches.
@@ -24,7 +25,8 @@ The main objective of this lab assignment is to get experienced with some of the
 
 ![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_1/Output.PNG)
 
-## Problem-2: Creating a dictionary with key as names and values as a list of (subjects, marks) in sorted order
+## Problem-2: 
+Creating a dictionary with key as names and values as a list of (subjects, marks) in sorted order
 ### Approach
 * The input is given in the program itself ( input --> list of tuples )
 * Initializing a dictionary with list elements as values.
@@ -37,7 +39,8 @@ The main objective of this lab assignment is to get experienced with some of the
 ### Output
 ![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_2/output.PNG)
 
-## Problem - 3: Library Management System using Python programming
+## Problem - 3: 
+Library Management System using Python programming
 ### Approach
 My Library system contains 3 below components:
 1. List all the available books
@@ -51,7 +54,8 @@ To implement this I have considered
 ### Output
 
 
-## Problem - 4: fetch comparison of the clustering algorithms in scikit-learn using beautiful soup
+## Problem - 4: 
+Fetch comparison of the clustering algorithms in scikit-learn using beautiful soup
 ### Approach
 1. Fetched all the data from the url using requests method.
 1. Parsed into html format using beautiful soup
@@ -65,7 +69,8 @@ To implement this I have considered
 ![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_4/Output.PNG)
 
 
-## Problem - 5: Comparing Different Classifications algorithms accuracy
+## Problem - 5: 
+Comparing Different Classifications algorithms accuracy
 ### Approach
 1. Importing all required libraries
 1. Loading telecom customer details dataset using the pandas library
@@ -123,7 +128,8 @@ To implement this I have considered
 
 ![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_5/AccuracyReport.PNG)
 
-## Problem - 6 : Comparing Different clustering alogirithms accuracy
+## Problem - 6 : 
+Comparing Different clustering alogirithms accuracy
 ### Approach
 1. Importing all required libraries
 1. Loading College details dataset using pandas library
@@ -167,7 +173,8 @@ To implement this I have considered
 
 
 
-## Problem - 8 : Create Multiple Regression and evaluate the model  using  RMSE  and  R2  and  observations  improvement before and after the EDA
+## Problem - 8 : 
+Create Multiple Regression and evaluate the model  using  RMSE  and  R2  and  observations  improvement before and after the EDA
 ### Approach
 1. Boston dataset is chosen from pandas
 1. Data is checked for the null values. If there are any null values then they will be replaced by mean. In this data set there are no null values.
