@@ -230,3 +230,6 @@ Create Multiple Regression and evaluate the model  using  RMSE  and  R2  and  ob
 ![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_8/Score.PNG)
 
 
+Conclusion:
+
+This Lab exercise is really very exciting and interesting which gave us the opportunity to cover various topics like python dictionaries(default dictionary), Object-Oriented concepts, beautiful soup, machine learning algorithms such as classification, clustering, and regression. Moreover, it helps us to practice through all the topic in one shot
