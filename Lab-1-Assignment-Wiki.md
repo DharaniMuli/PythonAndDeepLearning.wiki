@@ -46,13 +46,44 @@ My Library system contains 3 below components:
 1. List all the available books
 2. Request for Book
 3. Return Book
-To implement this I have considered
+
+Basically I divided my system into 3 classed availableBooks, checkoutBooks and BookReturn.
+* Available with check all the available books from my dic and prints
+* CheckOutBooks Class for checking out books which inherit properties of "availableBooks" Class(Child Class) to check book availability. Here if the book is avaialbe it issue the book or else gives a message saying "Sorry we don't have the book you requested". Once I issue the book I am updating number of books in my dictionary.
+* BookReturns Class will help us to back store the book which the user gives and update the dictionary accordingly.Here I am accessing and Updating the other class variables. When the user is returning the wrong book then they receive the message "Sorry we haven't issued any book with this name".
+* I have used cprint package in the python to print the messages with their appropriate colors like if is sucess message with green in color.
+from termcolor import colored, cprint
+
 
 ### Workflow
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_3/Code1.PNG)
 
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_3/Code2.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_3/Code3.PNG)
 
 ### Output
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_3/Output1.PNG)
 
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_3/Output2.PNG)
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_3/Output3.PNG)
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_3/Output4.PNG)
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_3/Output5.PNG)
+
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_3/Output6.PNG)
+
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_3/Output7.PNG)
 
 ## Problem - 4: 
 Fetch comparison of the clustering algorithms in scikit-learn using beautiful soup
