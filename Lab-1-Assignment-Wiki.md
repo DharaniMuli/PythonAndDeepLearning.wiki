@@ -50,6 +50,21 @@ To implement this I have considered
 
 ### Output
 
+
+## Problem - 4: fetch comparison of the clustering algorithms in scikit-learn using beautiful soup
+### Approach
+1. Fetched all the data from the url using requests method.
+1. Parsed into html format using beautiful soup
+1. Retrieved table of a particular class name
+1. Iterated through all the td elements and fetched all the text and stripped it using strip() method.
+### Workflow
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_4/Code.PNG)
+
+### Output
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-1/PythonLab-1/Screenshots/Task_4/Output.PNG)
+
+
 ## Problem - 5: Comparing Different Classifications algorithms accuracy
 ### Approach
 1. Importing all required libraries
