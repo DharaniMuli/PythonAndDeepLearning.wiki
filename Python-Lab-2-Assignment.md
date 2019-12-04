@@ -1,3 +1,20 @@
+# Team members
+* Dharani, Muli: CLASS ID: 21
+* Teja, Devarapalli: CLASS ID: 12
+* Ugandhar Reddy, Singani: CLASS ID:31
+
+Introduction
+This report is about python and Deep Learning basic concepts
+
+Objective :
+The main objective of this lab assignment is to get handsome experience in Keras library by using neural networks like LSTM, CNN and also machine learning algorithms like Logistic regression and Linear regression.
+
+## Question-1: Implementing linear regression
+
+## Question-2: Implementing Logistic Regression
+
+## Question-3: Implement the image classification with CNN model the given datasets 
+
 ## Question-4: Implementing text classification on movie reviews dataset using the CNN model.
 Approach
 1. We have selected spam data to do text classification using the CNN model.
@@ -48,3 +65,15 @@ Approach
 ![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-2/Screenshots/Task_5/4.PNG)
 
 ![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-2/Screenshots/Task_5/5.PNG)
+
+
+## Question-6: Comparing the results of CNN and LSTM models for test classification.
+LSTM shows better results compared to the CNN model in case of text classification with a large set of data whereas in the case of small data set ==> the accuracies and the loss functions are almost the same.
+The accuracies are almost near to 50% in the case of the movie review dataset.
+The accuracy for CNN is a little bit less on performing the tests with the same dataset.
+
+## Question-7: Apply Autoencoders on MNIST dataset
+
+## Source Code:
+
+## Video Link
