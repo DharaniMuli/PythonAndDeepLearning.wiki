@@ -1,4 +1,4 @@
-## Problem-3 : Implementing text classification on movie reviews dataset using CNN model.
+## Question-4 : Implementing text classification on movie reviews dataset using CNN model.
 Approach
 1. We have selected spam data to do text classification using CNN model.
 1. There are two fields in the dataset - {Phrase and Sentiment}, where Phrase is the text and the Sentimentis the target feature contains whether the Phrase is {Positive, negative, neutral etc}.
@@ -13,3 +13,9 @@ Approach
 * Flattening to the single vector. Adding the output layer with sigmoid activation function as there are only 2 categories (binary Classification).
 1. After building the model - running the model with 4 epochs, 40 batch size.
 1. Checking the train data accuracy, score and the validation data accuracy, score.
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-2/Screenshots/Task_4/1.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-2/Screenshots/Task_4/2.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-2/Screenshots/Task_4/3.PNG)
