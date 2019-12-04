@@ -1,4 +1,4 @@
-Problem-3 : Implementing text classification on movie reviews dataset using CNN model.
+## Problem-3 : Implementing text classification on movie reviews dataset using CNN model.
 Approach
 1. We have selected spam data to do text classification using CNN model.
 1. There are two fields in the dataset - {Phrase and Sentiment}, where Phrase is the text and the Sentimentis the target feature contains whether the Phrase is {Positive, negative, neutral etc}.
