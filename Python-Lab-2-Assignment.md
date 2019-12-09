@@ -142,7 +142,7 @@ Approach
 
 ## Question-6: Comparing the results of CNN and LSTM models for test classification.
 LSTM shows better results compared to the CNN model in case of text classification with a large set of data whereas in the case of small data set ==> the accuracies and the loss functions are almost the same.
-The accuracies are almost near to 50% in the case of the movie review dataset.
+The accuracies are almost near to 70% in the case of the movie review dataset.
 The accuracy for CNN is a little bit less on performing the tests with the same dataset.
 
 
