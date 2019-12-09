@@ -38,7 +38,7 @@ Batch Size 50 to 100.
 **activation function from  sigmoid to tanh decreased loss**
 ![](https://raw.githubusercontent.com/Tejadevarapalli/Pythonpic/master/lab/tanh1.JPG)
 
-## Question-1:Implement Logistic Regression
+## Question-2:Implement Logistic Regression
 
 **Approach**
 * Using heart dataset.
@@ -61,7 +61,7 @@ Batch Size 50 to 100.
 **Changed activation function from sigmoid to Softmax. The loss increased, accuracy decreased.**
 ![](https://raw.githubusercontent.com/Tejadevarapalli/Pythonpic/master/lab/sigmod2.JPG)
 
-##Question:-3 :Implement the image classification with CNN model.
+## Question:-3 :Implement the image classification with CNN model.
 **Approach**
 1. Loaded the training dataset and the validation dataset into the pandas.
 2. Created the CNN model and used the softmax activation function.
@@ -136,7 +136,7 @@ The accuracies are almost near to 50% in the case of the movie review dataset.
 The accuracy for CNN is a little bit less on performing the tests with the same dataset.
 
 
-##Question 7: Apply Autoencoders on MNIST dataset and show the encoding and decoding on a particular image. Make sure you document each and every line of the code.
+## Question 7: Apply Autoencoders on MNIST dataset and show the encoding and decoding on a particular image. Make sure you document each and every line of the code.
 
 1.Setting dimensions for input, encoder and decoder.
 
