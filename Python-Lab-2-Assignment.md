@@ -177,5 +177,9 @@ We learned how to apply deep learning concepts and algorithms to analyze and ret
 
 ## Source Code:
 
+https://github.com/DharaniMuli/PythonAndDeepLearning/tree/master/LabAssignments/Lab-2
+
 ## Video Link
-https://www.youtube.com/watch?v=sIc1t059RH4
+TASK-1,2,3,7: https://www.youtube.com/watch?v=sIc1t059RH4
+
+TASK-4,5,6: https://youtu.be/98Kls0w-57o
