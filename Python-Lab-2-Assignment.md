@@ -172,6 +172,9 @@ The accuracy for CNN is a little bit less on performing the tests with the same 
 **Output**
 ![](https://raw.githubusercontent.com/Tejadevarapalli/Pythonpic/master/lab/Figure_1.png)
 
+## Conclusion:
+We learned how to apply deep learning concepts and algorithms to analyze and retrieve excellent insights and predictions from data. We gained hands-on experience on how to do the predictions on different datasets using appropriate algorithms.
+
 ## Source Code:
 
 ## Video Link
