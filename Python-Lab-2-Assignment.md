@@ -139,6 +139,7 @@ Approach
 
 ![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-2/Screenshots/Task_5/5.PNG)
 
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-2/Screenshots/Task_5/6.PNG)
 
 ## Question-6: Comparing the results of CNN and LSTM models for test classification.
 CNN shows better results compared to the LSTM model in case of text classification with a large set of data whereas in the case of small data set ==> the accuracies and the loss functions are almost the same.
