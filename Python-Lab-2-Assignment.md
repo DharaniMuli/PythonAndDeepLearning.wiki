@@ -11,6 +11,8 @@ The main objective of this lab assignment is to get handsome experience in Keras
 
 ## Question-1: Implementing linear regression
 
+
+
 ## Question-2: Implementing Logistic Regression
 
 ## Question-3: Implement the image classification with CNN model the given datasets 
