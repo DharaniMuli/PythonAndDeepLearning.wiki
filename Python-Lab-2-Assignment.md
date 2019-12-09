@@ -135,7 +135,32 @@ LSTM shows better results compared to the CNN model in case of text classificati
 The accuracies are almost near to 50% in the case of the movie review dataset.
 The accuracy for CNN is a little bit less on performing the tests with the same dataset.
 
-## Question-7: Apply Autoencoders on MNIST dataset
+
+##Question 7: Apply Autoencoders on MNIST dataset and show the encoding and decoding on a particular image. Make sure you document each and every line of the code.
+
+1.Setting dimensions for input, encoder and decoder.
+
+2.Using model to map input to its reconstruction.
+
+3.Using model to map input to its encoded representation.
+
+4.Creating the decoder layer.
+
+5.Compiling the model and training the data set.
+
+6.Introducing noise into the model.
+
+7.Fitting the autoencoder model and plotting the encoding and decoding.
+
+**Source code**
+![](https://raw.githubusercontent.com/Tejadevarapalli/Pythonpic/master/lab/task7.JPG)
+
+![](https://raw.githubusercontent.com/Tejadevarapalli/Pythonpic/master/lab/task7.1.JPG)
+
+![](https://raw.githubusercontent.com/Tejadevarapalli/Pythonpic/master/lab/task7.3.JPG)
+
+**Output**
+![](https://raw.githubusercontent.com/Tejadevarapalli/Pythonpic/master/lab/Figure_1.png)
 
 ## Source Code:
 
