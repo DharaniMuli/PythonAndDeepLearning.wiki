@@ -80,7 +80,7 @@ Batch Size 50 to 100.
 
 ## Question-4: Implementing text classification on movie reviews dataset using the CNN model.
 Approach
-1. We have selected spam data to do text classification using the CNN model.
+1. We have selected train and test data of movie reviews to do text classification using the CNN model.
 1. There are two fields in the dataset - {Phrase and Sentiment}, where Phrase is the text and the Sentimentis the target feature contains whether the Phrase is {Positive, negative, neutral etc}.
 1. Preprocessing the data:
 *  X Features ==> It is tokenized the words with max number of words as 2000. converting each Phrase into a vector with numbers assigned to each word in the Phrase. Next, all the vectors are padded to the same length.
@@ -112,7 +112,7 @@ Approach
 
 ## Question-5: Implementing text classification on the movie review dataset using the LSTM model.
 Approach
-1. We have selected spam data to do text classification using LSTM model.
+1. We have selected train and test data of movie review to do text classification using LSTM model.
 1. There are two fields in the dataset - {Phrase and Sentiment}, where Phrase is the text and the category is the target feature contains whether the Phrase is {Positive, negative, neutral etc}.
 1. Pre processing the data:
 * X Features ==> It is tokenized the words with max number of words as 2000. converting each Phrase into a vector with numbers assigned to each word in the Phrase. Next all the vectors are padded to the same length.
