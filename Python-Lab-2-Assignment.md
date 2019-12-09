@@ -94,11 +94,21 @@ Approach
 6. After building the model - running the model with 4 epochs, 40 batch size.
 7. Checking the train data accuracy, score, and validation data accuracy, score.
 
-![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-2/Screenshots/Task_4/1.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-2/Screenshots/Task_4/1_1.PNG)
 
-![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-2/Screenshots/Task_4/2.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-2/Screenshots/Task_4/1_2.PNG)
 
-![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-2/Screenshots/Task_4/3.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-2/Screenshots/Task_4/1_3.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-2/Screenshots/Task_4/1_4.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-2/Screenshots/Task_4/1_5.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-2/Screenshots/Task_4/1_6.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-2/Screenshots/Task_4/1_7.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/PythonAndDeepLearning/master/LabAssignments/Lab-2/Screenshots/Task_4/1_8.PNG)
 
 ## Question-5: Implementing text classification on the movie review dataset using the LSTM model.
 Approach
@@ -131,7 +141,7 @@ Approach
 
 
 ## Question-6: Comparing the results of CNN and LSTM models for test classification.
-LSTM shows better results compared to the CNN model in case of text classification with a large set of data whereas in the case of small data set ==> the accuracies and the loss functions are almost the same.
+CNN shows better results compared to the LSTM model in case of text classification with a large set of data whereas in the case of small data set ==> the accuracies and the loss functions are almost the same.
 The accuracies are almost near to 50% in the case of the movie review dataset.
 The accuracy for CNN is a little bit less on performing the tests with the same dataset.
 
